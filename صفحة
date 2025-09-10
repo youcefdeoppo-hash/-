@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خطة 30 منشور للشهر</title>
+<style>
+body { font-family: 'Arial', sans-serif; background: #f0f2f5; margin: 0; padding: 20px; }
+.container { max-width: 900px; margin: auto; }
+h1 { text-align: center; color: #333; }
+.post-card { background: #fff; border-radius: 15px; padding: 20px; margin: 15px 0; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.2s; }
+.post-card:hover { transform: scale(1.02); }
+.post-card h2 { margin-top: 0; color: #007BFF; }
+.post-card p { margin: 8px 0; line-height: 1.5; }
+.post-card a { color: #FF5722; text-decoration: none; font-weight: bold; }
+.post-card a:hover { text-decoration: underline; }
+.hashtag { color: #4CAF50; font-weight: bold; }
+.tip { font-style: italic; color: #555; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>خطة 30 منشور للشهر</h1>
+
+<div class="post-card">
+<h2>اليوم 1</h2>
+<p>من جدّ وجد، ومن زرع حصد. 🌱💪</p>
+<p class="hashtag">#تحفيز #نجاح #إلهام #تطوير_الذات</p>
+<p>فيديو جاهز: <a href="https://www.pexels.com/video/856203/" target="_blank">تحميل الفيديو</a></p>
+<p class="tip">نصيحة تفاعل: رد على التعليقات بعبارة تشجيعية قصيرة</p>
+</div>
+
+<div class="post-card">
+<h2>اليوم 2</h2>
+<p>سبحان الله، القلب ينبض حوالي 100 ألف مرة في اليوم! ❤️</p>
+<p class="hashtag">#معلومة #حقائق #صحة #إعجاز</p>
+<p>فيديو جاهز: <a href="https://pixabay.com/videos/heartbeat-pulse-healthy-medical-26170/" target="_blank">تحميل الفيديو</a></p>
+<p class="tip">نصيحة تفاعل: اطلب من المتابعين مشاركة تجربة مشابهة</p>
+</div>
+
+<div class="post-card">
+<h2>اليوم 3</h2>
+<p>اقرأ وتعلم كل يوم شيء جديد. المعرفة قوة لا تنضب! 📚💡</p>
+<p class="hashtag">#تعلم #معلومة #تطوير_الذات #قراءة</p>
+<p>فيديو جاهز: <a href="https://mixkit.co/free-stock-video/books-on-a-shelf-245/" target="_blank">تحميل الفيديو</a></p>
+<p class="tip">نصيحة تفاعل: اطلب من المتابعين ذكر الكتاب المفضل لديهم</p>
+</div>
+
+<div class="post-card">
+<h2>اليوم 4</h2>
+<p>الحياة قصيرة، فلا تضيع وقتك في الحقد والغيرة. كن إيجابيًا 🌟</p>
+<p class="hashtag">#إيجابية #حكمة #تحفيز #تطوير_الذات</p>
+<p>فيديو جاهز: <a href="https://www.pexels.com/video/854418/" target="_blank">تحميل الفيديو</a></p>
+<p class="tip">نصيحة تفاعل: اطلب من المتابعين مشاركة نصيحة إيجابية</p>
+</div>
+
+<div class="post-card">
+<h2>اليوم 5</h2>
+<p>كل يوم فرصة جديدة لتصبح أفضل نسخة من نفسك. استغلها! 💪✨</p>
+<p class="hashtag">#تطوير_الذات #تحفيز #نجاح #حياة_أفضل</p>
+<p>فيديو جاهز: <a href="https://pixabay.com/videos/motivation-success-inspiration-3308/" target="_blank">تحميل الفيديو</a></p>
+<p class="tip">نصيحة تفاعل: شجع المتابعين على ذكر هدفهم لهذا اليوم</p>
+</div>
+
+<!-- باقي الأيام ممكن إضافتها بنفس الطريقة -->
+
+</div>
+</body>
+</html>
